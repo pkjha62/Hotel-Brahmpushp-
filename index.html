@@ -2,158 +2,487 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-   <link rel="icon" type="image/png" href="./assats/hotel.png">
-  <title>Hotel Brahmpushp – Deoghar</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hotel Brahmpushp – Clean & comfortable rooms near Baba Baidyanath Dham, Deoghar. Deluxe, Super Deluxe & Suite rooms with AC, Wi-Fi, room service, and free parking.">
+  <meta property="og:title" content="Hotel Brahmpushp – Deoghar">
+  <meta property="og:description" content="Comfortable hotel rooms near Baba Baidyanath Dham temple. Book Deluxe, Super Deluxe & Suite rooms.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1b2e4a">
+  <link rel="icon" type="image/png" href="./assets/hotel.png">
+  <title>Hotel Brahmpushp – Deoghar</title>
+  <link rel="preload" href="./assets/hotal.jpeg" as="image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- SVG Icon Sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-bed" viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+    <symbol id="icon-crown" viewBox="0 0 24 24"><path d="M2 17l2-11 5 4 3-7 3 7 5-4 2 11H2z"/><path d="M2 17h20v2H2z"/></symbol>
+    <symbol id="icon-snowflake" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/></symbol>
+    <symbol id="icon-wifi" viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></symbol>
+    <symbol id="icon-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></symbol>
+    <symbol id="icon-cooking" viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="M6 8v.01M10 8v.01M14 8v.01"/></symbol>
+    <symbol id="icon-elevator" viewBox="0 0 24 24"><path d="M7 3v18"/><path d="M3 7l4-4 4 4"/><path d="M17 21V3"/><path d="M13 17l4 4 4-4"/></symbol>
+    <symbol id="icon-sunrise" viewBox="0 0 24 24"><path d="M12 2v8"/><path d="M4.93 10.93l1.41 1.41"/><path d="M2 18h2M20 18h2"/><path d="M17.66 12.34l1.41-1.41"/><path d="M16 18a4 4 0 0 0-8 0"/><path d="M2 22h20"/></symbol>
+    <symbol id="icon-parking" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="icon-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M8 10h.01M16 10h.01M8 14h.01M16 14h.01"/></symbol>
+    <symbol id="icon-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="M11.5 11.5L17 6"/><path d="M15 8l4-2"/></symbol>
+    <symbol id="icon-door" viewBox="0 0 24 24"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h3M13 20h9"/><path d="M10 12v.01"/><path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561z"/></symbol>
+    <symbol id="icon-star-filled" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="icon-star-empty" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="icon-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M8 11h6"/><path d="M11 8v6"/></symbol>
+  </svg>
 
-  <!-- HEADER -->
-  <header>
-    <h1>Hotel Brahmpushp</h1>
-    <p>Near Baba Baidyanath Dham, Deoghar</p>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar" aria-label="Primary navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Hotel Brahmpushp home">
+        <span class="nav-logo-mark" aria-hidden="true">HB</span>
+        <span class="nav-logo-text">
+          <strong>Hotel Brahmpushp</strong>
+          <small>Deoghar</small>
+        </span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" aria-label="Toggle navigation" aria-controls="primary-menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <div class="nav-backdrop" aria-hidden="true"></div>
+      <ul class="nav-links" id="primary-menu" role="menu">
+        <li class="nav-drawer-header" role="none" aria-hidden="true">
+          <span class="nav-drawer-brand">Hotel Brahmpushp</span>
+          <label for="nav-toggle" class="nav-drawer-close" aria-label="Close menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18"/><path d="M6 6l12 12"/></svg>
+          </label>
+        </li>
+        <li role="none"><a href="#home" role="menuitem">Home</a></li>
+        <li role="none"><a href="#about" role="menuitem">About</a></li>
+        <li role="none"><a href="#rooms" role="menuitem">Rooms</a></li>
+        <li role="none"><a href="#gallery" role="menuitem">Gallery</a></li>
+        <li role="none"><a href="#location" role="menuitem">Location</a></li>
+        <li role="none"><a href="#testimonials" role="menuitem">Reviews</a></li>
+        <li role="none"><a href="tel:+919065874157" class="nav-cta" role="menuitem">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="home" role="banner">
+    <div class="hero-overlay"></div>
+    <div class="hero-content" data-animate="fade-in">
+      <p class="hero-eyebrow">A calm stay just 900m from Baba Baidyanath Dham</p>
+      <h1>Comfort, Care, and Convenience in Deoghar</h1>
+      <p class="hero-subtitle">A welcoming hotel for pilgrims, families, and short city stays</p>
+      <p class="hero-tagline">Enjoy clean rooms, quick booking help, and a peaceful atmosphere close to the temple and key city routes.</p>
+      <div class="hero-trust" data-animate="fade-up" data-delay="100">
+        <span>Temple-side Location</span>
+        <span>Family Friendly</span>
+        <span>24×7 Reception</span>
+      </div>
+      <div class="hero-buttons">
+        <a href="tel:+919065874157" class="btn btn-primary">Book Your Stay</a>
+        <a href="#rooms" class="btn btn-outline">Explore Rooms</a>
+      </div>
+      <div class="hero-info-strip" data-animate="fade-up" data-delay="180">
+        <div class="hero-feature">
+          <strong>Clean Comfort</strong>
+          <span>Well-kept rooms with essential amenities</span>
+        </div>
+        <div class="hero-feature">
+          <strong>Fast Assistance</strong>
+          <span>Direct call and WhatsApp booking support</span>
+        </div>
+        <div class="hero-feature">
+          <strong>Easy Access</strong>
+          <span>Convenient reach to the temple and city center</span>
+        </div>
+      </div>
+    </div>
   </header>
 
-  <!-- CALL TO ACTION -->
-  <section class="cta">
-  <a href="tel:+919065874157" class="call">
-    <img src="./Assats/phone-call.png" alt="Call" class="cta-icon">
-  </a>
+  <main id="main-content">
 
-  <a href="https://wa.me/919065874157" target="_blank" class="whatsapp">
-    <img src="./Assats/whatsapp.png" alt="WhatsApp" class="cta-icon">
-  </a>
-</section>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">About Us</h2>
+        <div class="section-divider" data-animate="fade-up"></div>
+        <div class="about-content" data-animate="fade-up">
+          <p>
+            Welcome to <strong>Hotel Brahmpushp</strong> — a clean, comfortable, and practical stay for
+            pilgrims and families visiting Deoghar. Located just <strong>900 meters</strong> from
+            Baba Baidyanath Dham, the hotel is designed to make temple visits and family trips feel
+            smooth, restful, and convenient.
+          </p>
+          <div class="about-stats">
+            <div class="about-stat">
+              <strong>900m</strong>
+              <span>From Baba Baidyanath Dham</span>
+            </div>
+            <div class="about-stat">
+              <strong>24×7</strong>
+              <span>Reception support</span>
+            </div>
+            <div class="about-stat">
+              <strong>Free</strong>
+              <span>Parking for guests</span>
+            </div>
+          </div>
+          <div class="about-highlights">
+            <div class="about-pill">
+              <strong>Prime Location</strong>
+              <span>Quick access to the temple and major city routes.</span>
+            </div>
+            <div class="about-pill">
+              <strong>Clean Comfort</strong>
+              <span>Well-maintained rooms with practical modern essentials.</span>
+            </div>
+            <div class="about-pill">
+              <strong>Warm Service</strong>
+              <span>Helpful support for families, pilgrims, and short stays.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- ROOMS -->
+    <section id="rooms" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Rooms We Offer</h2>
+        <div class="section-divider" data-animate="fade-up"></div>
+        <div class="rooms-grid">
+          <div class="room-card" data-animate="fade-up">
+            <div class="room-media">
+              <img src="./assets/room1.jpeg" alt="Deluxe room at Hotel Brahmpushp" loading="lazy" width="914" height="1280">
+            </div>
+            <div class="room-icon" aria-hidden="true"><svg class="icon"><use href="#icon-bed"></use></svg></div>
+            <h3>Deluxe</h3>
+            <p class="room-meta">Best for 2 guests</p>
+            <p class="room-price">Call for today's rate</p>
+            <p>Smart comfort for couples and short pilgrim stays with the essentials you need.</p>
+            <ul>
+              <li>Air Conditioned</li>
+              <li>Attached Washroom</li>
+              <li>Free Wi-Fi</li>
+            </ul>
+            <a href="tel:+919065874157" class="btn btn-small">Book This Room</a>
+          </div>
+          <div class="room-card" data-animate="fade-up" data-delay="100">
+            <div class="room-badge">Popular</div>
+            <div class="room-media">
+              <img src="./assets/room2.jpeg" alt="Super Deluxe room at Hotel Brahmpushp" loading="lazy" width="1080" height="804">
+            </div>
+            <div class="room-icon" aria-hidden="true"><svg class="icon"><use href="#icon-star"></use></svg></div>
+            <h3>Super Deluxe</h3>
+            <p class="room-meta">Best for families</p>
+            <p class="room-price">Call for today's rate</p>
+            <p>Extra space, better comfort, and balcony access for a relaxed family visit.</p>
+            <ul>
+              <li>Air Conditioned</li>
+              <li>Balcony Access</li>
+              <li>Room Service</li>
+            </ul>
+            <a href="tel:+919065874157" class="btn btn-small">Book This Room</a>
+          </div>
+          <div class="room-card" data-animate="fade-up" data-delay="200">
+            <div class="room-media">
+              <img src="./assets/room3.jpeg" alt="Suite room at Hotel Brahmpushp" loading="lazy" width="1080" height="806">
+            </div>
+            <div class="room-icon" aria-hidden="true"><svg class="icon"><use href="#icon-crown"></use></svg></div>
+            <h3>Suite</h3>
+            <p class="room-meta">More space, more privacy</p>
+            <p class="room-price">Call for today's rate</p>
+            <p>A spacious option for longer stays, family convenience, and premium comfort.</p>
+            <ul>
+              <li>Air Conditioned</li>
+              <li>Separate Living Area</li>
+              <li>Premium Amenities</li>
+            </ul>
+            <a href="tel:+919065874157" class="btn btn-small">Book This Room</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- ABOUT -->
-  <section>
-    <h2>About Us</h2>
-    <p>
-      Clean & comfortable rooms for pilgrims and families.
-      Walking distance from Baba Baidyanath Dham.
-    </p>
-    <ul>
-        <h3>Rooms We Offer</h3>
-        <li> Deluxe </li>
-        <li> Super Deluxe </li>
-        <li> Suite</li>
-    </ul>
-  </section>
+    <!-- FACILITIES -->
+    <section id="facilities" class="section">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Our Facilities</h2>
+        <div class="section-divider" data-animate="fade-up"></div>
+        <div class="facilities-grid stagger-children">
+          <div class="facility-card" data-animate="fade-up">
+            <span class="facility-icon" aria-hidden="true"><svg class="icon"><use href="#icon-snowflake"></use></svg></span>
+            <span class="facility-label">Air-Conditioned Rooms</span>
+          </div>
+          <div class="facility-card" data-animate="fade-up" data-delay="50">
+            <span class="facility-icon" aria-hidden="true"><svg class="icon"><use href="#icon-wifi"></use></svg></span>
+            <span class="facility-label">Wi-Fi (24/7)</span>
+          </div>
+          <div class="facility-card" data-animate="fade-up" data-delay="100">
+            <span class="facility-icon" aria-hidden="true"><svg class="icon"><use href="#icon-utensils"></use></svg></span>
+            <span class="facility-label">Room Service</span>
+          </div>
+          <div class="facility-card" data-animate="fade-up" data-delay="150">
+            <span class="facility-icon" aria-hidden="true"><svg class="icon"><use href="#icon-cooking"></use></svg></span>
+            <span class="facility-label">Separate Kitchen</span>
+          </div>
+          <div class="facility-card" data-animate="fade-up" data-delay="200">
+            <span class="facility-icon" aria-hidden="true"><svg class="icon"><use href="#icon-elevator"></use></svg></span>
+            <span class="facility-label">Elevator Facility</span>
+          </div>
+          <div class="facility-card" data-animate="fade-up" data-delay="250">
+            <span class="facility-icon" aria-hidden="true"><svg class="icon"><use href="#icon-sunrise"></use></svg></span>
+            <span class="facility-label">Balcony Rooms</span>
+          </div>
+          <div class="facility-card" data-animate="fade-up" data-delay="300">
+            <span class="facility-icon" aria-hidden="true"><svg class="icon"><use href="#icon-parking"></use></svg></span>
+            <span class="facility-label">Free Parking</span>
+          </div>
+          <div class="facility-card" data-animate="fade-up" data-delay="350">
+            <span class="facility-icon" aria-hidden="true"><svg class="icon"><use href="#icon-clock"></use></svg></span>
+            <span class="facility-label">24×7 Reception</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- Facilities -->
-   <section>
-    <h2>Facilities:</h2>
-    <ul type="none">
-        <li>✔️ Air-Conditioned Rooms</li>
-        <li>✔️ Wi-Fi (24/7)</li>
-        <li>✔️ Room Service</li>
-        <li>✔️ Separate Kitchen</li>
-        <li>✔️ Elevator (Lift) Facility</li>
-        <li>✔️ Balcony Rooms Available</li>
-        <li>✔️ Free Parking</li>
-    </ul>
+    <!-- GALLERY -->
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Gallery</h2>
+        <div class="section-divider" data-animate="fade-up"></div>
+        <div class="gallery-grid stagger-children">
+          <div class="gallery-item gallery-wide" data-animate="fade-up">
+            <img src="./assets/banner-temple.jpg" alt="Baba Baidyanath Dham Temple view" loading="lazy" width="1200" height="800">
+            <span class="gallery-zoom-icon" aria-hidden="true"><svg class="icon"><use href="#icon-zoom"></use></svg></span>
+            <span class="gallery-caption">Baba Baidyanath Dham, Deoghar</span>
+          </div>
+          <div class="gallery-item" data-animate="fade-up">
+            <img src="./assets/hotal.jpeg" alt="Hotel Brahmpushp exterior" loading="lazy" width="914" height="1280">
+            <span class="gallery-zoom-icon" aria-hidden="true"><svg class="icon"><use href="#icon-zoom"></use></svg></span>
+            <span class="gallery-caption">Hotel exterior</span>
+          </div>
+          <div class="gallery-item" data-animate="fade-up">
+            <img src="./assets/Washroom.jpeg" alt="Clean attached washroom with modern fittings" loading="lazy" width="914" height="1280">
+            <span class="gallery-zoom-icon" aria-hidden="true"><svg class="icon"><use href="#icon-zoom"></use></svg></span>
+            <span class="gallery-caption">Neat washroom</span>
+          </div>
+          <div class="gallery-item" data-animate="fade-up">
+            <img src="./assets/resecption.jpeg" alt="Hotel reception desk with staff" loading="lazy" width="579" height="811">
+            <span class="gallery-zoom-icon" aria-hidden="true"><svg class="icon"><use href="#icon-zoom"></use></svg></span>
+            <span class="gallery-caption">Reception area</span>
+          </div>
+          <div class="gallery-item" data-animate="fade-up">
+            <img src="./assets/room1.jpeg" alt="Deluxe room interior" loading="lazy" width="914" height="1280">
+            <span class="gallery-zoom-icon" aria-hidden="true"><svg class="icon"><use href="#icon-zoom"></use></svg></span>
+            <span class="gallery-caption">Deluxe room</span>
+          </div>
+          <div class="gallery-item" data-animate="fade-up">
+            <img src="./assets/room2.jpeg" alt="Super Deluxe room" loading="lazy" width="1080" height="804">
+            <span class="gallery-zoom-icon" aria-hidden="true"><svg class="icon"><use href="#icon-zoom"></use></svg></span>
+            <span class="gallery-caption">Super Deluxe</span>
+          </div>
+          <div class="gallery-item" data-animate="fade-up">
+            <img src="./assets/room3.jpeg" alt="Suite room view" loading="lazy" width="1080" height="806">
+            <span class="gallery-zoom-icon" aria-hidden="true"><svg class="icon"><use href="#icon-zoom"></use></svg></span>
+            <span class="gallery-caption">Suite comfort</span>
+          </div>
+          <div class="gallery-item" data-animate="fade-up">
+            <img src="./assets/room4.jpeg" alt="Room with balcony" loading="lazy" width="1080" height="808">
+            <span class="gallery-zoom-icon" aria-hidden="true"><svg class="icon"><use href="#icon-zoom"></use></svg></span>
+            <span class="gallery-caption">Balcony room</span>
+          </div>
+          <div class="gallery-item" data-animate="fade-up">
+            <img src="./assets/room5.jpeg" alt="Premium room amenities" loading="lazy" width="1080" height="804">
+            <span class="gallery-zoom-icon" aria-hidden="true"><svg class="icon"><use href="#icon-zoom"></use></svg></span>
+            <span class="gallery-caption">Premium amenities</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-   </section>
+    <!-- TIMINGS -->
+    <section id="timings" class="section">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Timings</h2>
+        <div class="section-divider" data-animate="fade-up"></div>
+        <div class="timings-grid" data-animate="fade-up">
+          <div class="timing-card">
+            <span class="timing-icon" aria-hidden="true"><svg class="icon"><use href="#icon-building"></use></svg></span>
+            <h3>Reception</h3>
+            <p>24×7 Available</p>
+          </div>
+          <div class="timing-card">
+            <span class="timing-icon" aria-hidden="true"><svg class="icon"><use href="#icon-key"></use></svg></span>
+            <h3>Check-In</h3>
+            <p>1:00 PM</p>
+          </div>
+          <div class="timing-card">
+            <span class="timing-icon" aria-hidden="true"><svg class="icon"><use href="#icon-door"></use></svg></span>
+            <h3>Check-Out</h3>
+            <p>11:00 AM</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- GALLERY -->
-   <section>
-  <h2 class="gallery">Gallery</h2>
-  <section class="himage">
+    <!-- LOCATION -->
+    <section id="location" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Location</h2>
+        <div class="section-divider" data-animate="fade-up"></div>
+        <div class="location-info" data-animate="fade-up">
+          <address>
+            <p><strong>Baba Mandir Road, Pandit B. N. Jha Path, Deoghar, Jharkhand 814112</strong></p>
+          </address>
+          <p>Just 900 meters from Baba Baidyanath Dham with convenient access for darshan, family stays, and city travel.</p>
+          <p class="location-note">Easy to reach from Baba Mandir Road, with guest parking and direct call support for arrival help.</p>
+          <div class="location-actions">
+            <a href="https://maps.google.com/?q=Hotel+Brahmpushp+Deoghar+Jharkhand" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-location">Get Directions</a>
+            <a href="tel:+919065874157" class="btn btn-small">Call Reception</a>
+          </div>
+        </div>
+        <div class="map" data-animate="fade-up">
+          <iframe
+            src="https://maps.google.com/maps?q=Hotel+Brahmpushp+Deoghar+Jharkhand&output=embed"
+            allowfullscreen=""
+            loading="lazy"
+            title="Hotel Brahmpushp location on Google Maps"
+            aria-label="Google Maps showing the location of Hotel Brahmpushp in Deoghar"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
 
-    <img class="hotal_image1" src="./Assats/Banner of temple.png" alt="temple">
-    <img class="hotal_image4" src="./assats/hotal.jpeg" alt="Room">
-    <img class="hotal_image5" src="./Assats/Washroom.jpeg" alt="Room">
-    <img class="hotal_image6" src="./Assats/resecption.jpeg" alt="Room">
-    <img class="hotal_image7" src="./Assats/room1.jpeg" alt="Room">
-    <img class="hotal_image8" src="./Assats/room2.jpeg" alt="Room">
-    <img class="hotal_image9" src="./Assats/room3.jpeg" alt="Room">
-    <img class="hotal_image9" src="./Assats/room4.jpeg" alt="Room">
-    <img class="hotal_image9" src="./Assats/room5.jpeg" alt="Room">
-  </section>
-  </section>
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">What Our Guests Say</h2>
+        <div class="section-divider" data-animate="fade-up"></div>
+        <p class="testimonial-intro" data-animate="fade-up">Guests appreciate our clean rooms, attentive staff, and the ease of staying close to the temple area.</p>
+        <div class="testimonial-container stagger-children">
+          <div class="testimonial-card" data-animate="fade-up">
+            <img src="./assets/Rohit.png" alt="Rohit Sarwar" width="36" height="36">
+            <h3>Rohit Sarwar</h3>
+            <span>Delhi, India</span>
+            <p>Comfortable stay with good interiors and smooth service. The rooms felt clean, organized, and easy for a family visit.</p>
+            <div class="stars" role="img" aria-label="5 out of 5 stars"><svg class="icon"><use href="#icon-star-filled"></use></svg><svg class="icon"><use href="#icon-star-filled"></use></svg><svg class="icon"><use href="#icon-star-filled"></use></svg><svg class="icon"><use href="#icon-star-filled"></use></svg><svg class="icon"><use href="#icon-star-filled"></use></svg></div>
+          </div>
+          <div class="testimonial-card" data-animate="fade-up" data-delay="100">
+            <img src="./assets/shrikant.png" alt="Shrikant" width="36" height="36">
+            <h3>Shrikant</h3>
+            <span>Ranchi, Jharkhand</span>
+            <p>Very convenient for temple visits. Staff were helpful, rooms were spacious, and the overall experience felt worth the stay.</p>
+            <div class="stars" role="img" aria-label="4 out of 5 stars"><svg class="icon"><use href="#icon-star-filled"></use></svg><svg class="icon"><use href="#icon-star-filled"></use></svg><svg class="icon"><use href="#icon-star-filled"></use></svg><svg class="icon"><use href="#icon-star-filled"></use></svg><svg class="icon star-empty"><use href="#icon-star-empty"></use></svg></div>
+          </div>
+          <div class="testimonial-card" data-animate="fade-up" data-delay="200">
+            <img src="./assets/Ritu.png" alt="Ritu Choudhary" width="36" height="36">
+            <h3>Ritu Choudhary</h3>
+            <span>Kolkata, India</span>
+            <p>Neat rooms, good food, and polite staff. The location is convenient and the hotel offers a peaceful stay for families.</p>
+            <div class="stars" role="img" aria-label="5 out of 5 stars"><svg class="icon"><use href="#icon-star-filled"></use></svg><svg class="icon"><use href="#icon-star-filled"></use></svg><svg class="icon"><use href="#icon-star-filled"></use></svg><svg class="icon"><use href="#icon-star-filled"></use></svg><svg class="icon"><use href="#icon-star-filled"></use></svg></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- TIMINGS -->  
-  <section>
-    <h2>Timings</h2>
-    <p><strong>24×7 Reception Available</strong></p>
-    <p><strong>Chack-In :</strong> 1 PM</p>
-    <p><strong>Chack-Out :</strong> 11 AM</p>
-  </section>
+    <section id="stay-info" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Stay Information</h2>
+        <div class="section-divider" data-animate="fade-up"></div>
+        <div class="info-grid">
+          <div class="info-card" data-animate="fade-up">
+            <h3>Direct Booking Help</h3>
+            <p>Call or WhatsApp for room guidance, same-day availability, and check-in support.</p>
+          </div>
+          <div class="info-card" data-animate="fade-up" data-delay="100">
+            <h3>Family-Friendly Comfort</h3>
+            <p>Peaceful rooms, practical amenities, and a comfortable setting for short and extended stays.</p>
+          </div>
+          <div class="info-card" data-animate="fade-up" data-delay="200">
+            <h3>Convenient Arrival</h3>
+            <p>Easy temple access, reception assistance, and parking support for a smoother travel experience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- LOCATION -->
-  <section>
-    <h2>Location</h2>
-    <p><strong>📍 Located on Baba Mandir Road, Pandit B. N. Jha Path, Deoghar</strong></p>
-    <p><strong> 🚶 Just 900 meters from Baba Mandir</strong></p>
-    <section class="map">
-  <iframe 
-  src="https://www.google.com/maps?q=https:/Hotel Brahmpushp Deoghar Jharkhand&output=embed"
-  allowfullscreen=""
-  loading="lazy">
-</iframe>
-</section>
+  </main>
 
- <!-- TESTIMONIAL -->
-   <section class="testimonials">
-  <h2>What Our Guest Say</h2>
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" type="button">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
 
-  <div class="testimonial-container">
-
-    <!-- Testimonial Card -->
-    <div class="testimonial-card">
-      <img src="assats/Rohit.png" alt="Client">
-      <h3>Rohit sarewar</h3>
-      <span>Delhi, India</span>
-      <p>Amazing hotel with good interiors located opposite to Virat Palace and
-        Best hotel to stay in and the location is very good,
-         even the service was awesome and rooms were cleaned and well managed.
-      </p>
-      <div class="stars">★★★★★</div>
-    </div>
-
-    <!-- Testimonial Card -->
-    <div class="testimonial-card">
-      <img src="assats/shrikant.png" alt="Client">
-      <h3>Shrikant</h3>
-      <span>Ranchi, Jharkhand</span>
-      <p>
-        The hotel is located very close to the temple.
-        Staff is very helpful  and good the rooms are clean and big . 
-        The in hluse restaurant is very affordable and the food is ok nothing special.
-         Overall justifies the budget, highly recommended
-      </p>
-      <div class="stars">★★★★☆</div>
-    </div>
-
-    <!-- Testimonial Card -->
-    <div class="testimonial-card">
-      <img src="assats/Ritu.png" alt="Client">
-      <h3>Ritu Choudhary</h3>
-      <span>Kolkata, India</span>
-      <p>
-        Nice hotel. Rooms are neat and clean. Food is great at the in house restaurant.
-         temple is about 300 mts . Staffs are polite and very helpful.
-      </p>
-      <div class="stars">★★★★★</div>
-    </div>
-
-
+  <!-- FLOATING CTA -->
+  <div class="cta" id="floating-cta">
+    <a href="tel:+919065874157" class="cta-btn cta-call" aria-label="Call Hotel Brahmpushp reception">
+      <img src="./assets/phone-call.png" alt="" class="cta-icon">
+    </a>
+    <a href="https://wa.me/919065874157" target="_blank" rel="noopener noreferrer" class="cta-btn cta-whatsapp" aria-label="Chat with Hotel Brahmpushp on WhatsApp">
+      <img src="./assets/whatsapp.png" alt="" class="cta-icon">
+    </a>
   </div>
-</section>
 
-    <!-- </section> -->
-    <footer>
-    <p>© 2026 Hotel Brahmpushp</p>
-     <p class="designer">
-        Designed & Developed by 
-     <a href="https://wa.me/916200852372" target="_blank">
-        PJ Digital
-        </a>
-    </p>
-    </footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" type="button" aria-label="Close image preview">×</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous image">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="Next image">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-image" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
 
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>Hotel Brahmpushp</h3>
+        <p>Baba Mandir Road, Pandit B. N. Jha Path, Deoghar, Jharkhand</p>
+        <p><a href="tel:+919065874157">+91 90658 74157</a></p>
+        <p class="footer-note">Call or WhatsApp for quick booking assistance.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#about">About</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#location">Location</a>
+      </div>
+      <div class="footer-links">
+        <h4>Information</h4>
+        <a href="#timings">Check-In / Check-Out</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#testimonials">Reviews</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Hotel Brahmpushp. All rights reserved.</p>
+      <p class="designer">
+        Designed &amp; Developed by
+        <a href="https://wa.me/916200852372" target="_blank" rel="noopener noreferrer">PJ Digital</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 
 </body>
 </html>
